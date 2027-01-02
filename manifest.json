@@ -2,10 +2,10 @@
   "source_commit": "ddb6266e0b139470e4dbed4a216a9f0dfe0425ea",
   "files": {
     "geoip.dat": {
-      "sha256": "37417e05676c186e2d4bd7949b0dc7af0aa17219da6474e451118676739093be"
+      "sha256": "7f512154286e7d3f441b905c44244e9cbe30e65fe265c5def3a6cfdf8933574b"
     },
     "geosite.dat": {
-      "sha256": "ee6534f9d85696f33598ded1acef121b444e0ed538658a7c3c86a6805981f79b"
+      "sha256": "a14376cd5259afa888974b77b915ee4527b596510d1b41d9e4da9f483e5b55df"
     }
   }
 }
